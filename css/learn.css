@@ -1,0 +1,114 @@
+/* Hero Banner */
+.learn-hero {
+    margin-top: 10px;
+    text-align: center;
+    padding: 38px 32px;
+    background-image: url("../images/soft-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    color: #121214;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.learn-hero h1 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 35px;
+    font-weight: 800;
+    color: #640f39;
+    margin-bottom: 10px;
+}
+
+.learn-hero p {
+    font-size: 16.5px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* Top Tag Filter Bag */
+.filter-bag-section {
+    margin-top: 32px;
+}
+
+.filter-bag-box {
+    padding: 24px 26px;
+    border-radius: 12px;
+    background-image: linear-gradient(rgba(233, 182, 194, 0.55), rgba(255, 233, 192, 0.55)), url("../images/maroon-soft.jpg");
+    background-size: cover;
+    border: 1px solid rgba(100, 15, 57, 0.25);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.filter-bag-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.filter-bag-header h2 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 24px;
+    color: #640f39;
+    margin-bottom: 3px;
+}
+
+.filter-bag-header p {
+    font-size: 14px;
+    color: #325543;
+}
+
+.clear-tags-btn {
+    padding: 8px 14px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #325543;
+    background-color: #fffbf2;
+    border: 1.5px solid #77ad86;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.clear-tags-btn:hover {
+    border-color: #640f39;
+    color: #640f39;
+}
+
+.filter-bag-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag-pill input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+}
+
+.tag-pill span {
+    display: inline-block;
+    padding: 8px 16px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #325543;
+    background-color: #fffbf2;
+    border: 1.5px solid #77ad86;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+}
+
+.tag-pill:hover span {
+    border-color: #640f39;
+    transform: translateY(-2px);
+}
+
+.tag-pill input[type="checkbox"]:checked + span {
+    background-color: #640f39;
+    border-color: #640f39;
+    color: #F9FAFB;
+}
+
