@@ -20,8 +20,8 @@
     margin: 0;
     border-radius: 8px;
     margin-top: -150px;
-    margin-bottom: 10px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+    margin-bottom: 0px;
+    /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7); */
 }
 
 .connect-hero h1 {
@@ -50,7 +50,7 @@
     margin: 0 auto;
     padding: 36px;
     border-radius: 12px;
-    background-image: linear-gradient(rgba(255, 233, 192, 0.45), rgba(255, 233, 192, 0.45)), url("../images/red-soft.jpg");
+    background-image: linear-gradient(rgba(175, 228, 148, 0.354), rgba(90, 33, 60, 0.55)), url("../images/flora.jpg");
     background-size: cover;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
     color: #121214;
