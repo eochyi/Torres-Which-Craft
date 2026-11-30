@@ -33,3 +33,339 @@
     margin-top: -150px;
 }
 
+/* Search Bar & Filter Trigger Button */
+
+.search-box {
+    flex: 1 1 320px;
+    min-width: 0;
+    max-width: 720px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px 16px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: #121214;
+    background-color: #fffbf2;
+    border: 1.5px solid #77ad86;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #640f39;
+    box-shadow: 0 0 0 3px rgba(100, 15, 57, 0.18);
+}
+
+/* Separate Filter Card Below Search Bar Card */
+.commission-filter-bag-section {
+    margin-top: 22px;
+}
+
+.commission-filter-bag-section[hidden] {
+    display: none;
+}
+
+.commission-filter-card {
+    padding: 24px 28px;
+    border-radius: 12px;
+    background-image: linear-gradient(rgba(255, 188, 224, 0.55), rgba(90, 33, 60, 0.55)), url("../images/pink.jpg");
+    background-size: cover;
+    border: 1px solid rgba(100, 15, 57, 0.25);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.commission-filter-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.commission-filter-header h2 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 26px;
+    color: #640f39;
+    margin-bottom: 3px;
+}
+
+.commission-filter-header p {
+    font-size: 14px;
+    color: #F9FAFB;
+}
+
+.commission-header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.commission-clear-btn,
+.commission-apply-btn {
+    padding: 9px 16px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.commission-clear-btn {
+    color: #121214;
+    background-color: #fffbf2;
+    border: 1px solid rgba(18, 18, 20, 0.16);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+}
+
+.commission-clear-btn:hover {
+    border-color: #640f39;
+    color: #640f39;
+}
+
+.commission-apply-btn {
+    color: #F9FAFB;
+    background-color: #325543;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
+}
+
+.commission-apply-btn:hover {
+    background-color: #640f39;
+}
+
+/* Pill Style Chips */
+.commission-filter-styles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.commission-tag-pill {
+    cursor: pointer;
+    user-select: none;
+}
+
+.commission-tag-pill input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.commission-tag-pill span {
+    display: inline-block;
+    padding: 8px 18px;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #121214;
+    background-color: #fffbf2;
+    border-radius: 999px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+    transition: all 0.2s ease;
+}
+
+.commission-tag-pill:hover span {
+    transform: translateY(-2px);
+}
+
+.commission-tag-pill input[type="checkbox"]:checked + span {
+    background-color: #640f39;
+    color: #F9FAFB;
+    font-weight: 600;
+}
+
+/* Price Range Row Inside the Same Card */
+.commission-price-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(100, 15, 57, 0.16);
+}
+
+.commission-price-label {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #640f39;
+}
+
+.commission-price-inputs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.commission-price-inputs label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #F9FAFB;
+}
+
+.commission-price-inputs input {
+    width: 115px;
+    padding: 7px 10px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13.5px;
+    color: #121214;
+    background-color: #fffbf2;
+    border: 1.5px solid #77ad86;
+    border-radius: 8px;
+}
+
+.commission-price-inputs input:focus {
+    outline: none;
+    border-color: #640f39;
+}
+
+.price-dash {
+    font-weight: 700;
+    color: #df92c3;
+}
+
+/* Section Headings */
+.featured-week-section,
+.explore-feed-section {
+    margin-top: 56px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.section-heading h2 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 32px;
+    color: #640f39;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    font-size: 15.5px;
+    color: #325543;
+}
+
+/* 3 Columns x 3 Rows Featured Grid */
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Shared Artwork Card Style */
+.art-item {
+    background-color: #fffbf2;
+    background-image: linear-gradient(rgba(255, 251, 242, 0.85), rgba(255, 251, 242, 0.85)), url("../images/lined-paper.jpg");
+    background-size: cover;
+    border: 1px solid rgba(100, 15, 57, 0.18);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.art-item:hover,
+.art-item:focus-visible {
+    transform: translateY(-5px);
+    border-color: #640f39;
+    box-shadow: 0 10px 22px rgba(100, 15, 57, 0.28);
+    outline: none;
+}
+
+.featured-grid .art-item img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.art-item-meta {
+    padding: 16px;
+}
+
+.art-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #325543;
+    background-color: rgba(119, 173, 134, 0.25);
+    border-radius: 999px;
+    margin-bottom: 8px;
+}
+
+.art-item-meta h3 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 20px;
+    color: #640f39;
+    margin-bottom: 3px;
+}
+
+.artist-byline {
+    font-size: 13.5px;
+    color: #325543;
+    margin-bottom: 8px;
+}
+
+.art-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: #121214;
+}
+
+/* Pinterest-Style Masonry Feed Below Featured */
+.masonry-feed {
+    column-count: 4;
+    column-gap: 20px;
+}
+
+.masonry-card {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 20px;
+    break-inside: avoid;
+}
+
+.masonry-card img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Varied heights so the Pinterest masonry staggered effect shows cleanly */
+.masonry-card img.ratio-tall {
+    height: 290px;
+}
+
+.masonry-card img.ratio-square {
+    height: 215px;
+}
+
+.masonry-card img.ratio-wide {
+    height: 165px;
+}
+
+.empty-results-msg {
+    text-align: center;
+    padding: 32px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #640f39;
+    background-color: rgba(255, 251, 242, 0.85);
+    border-radius: 10px;
+    margin-top: 16px;
+}
