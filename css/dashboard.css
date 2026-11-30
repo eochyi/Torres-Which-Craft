@@ -100,3 +100,458 @@
     border-radius: 999px;
 }
 
+
+/* Live Commission Slot Toggle Card */
+.commission-toggle-card {
+    flex: 0 1 310px;
+    min-width: 0;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(255, 251, 242, 0.88);
+    border: 1px solid rgba(100, 15, 57, 0.25);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.toggle-header h2 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 20px;
+    color: #640f39;
+}
+
+.slot-counter {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #325543;
+}
+
+.toggle-subtext {
+    font-size: 13.5px;
+    color: #121214;
+    margin-bottom: 14px;
+    line-height: 1.45;
+}
+
+.status-switch-group {
+    display: flex;
+    gap: 10px;
+}
+
+.status-btn {
+    flex: 1;
+    padding: 9px 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: 1.5px solid #325543;
+    background-color: #fffbf2;
+    color: #325543;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.status-btn:hover {
+    transform: translateY(-1px);
+}
+
+.status-btn.active-open {
+    background-color: #325543;
+    border-color: #325543;
+    color: #F9FAFB;
+}
+
+.status-btn.active-closed {
+    background-color: #640f39;
+    border-color: #640f39;
+    color: #F9FAFB;
+}
+
+/* Revenue & Rating Stats Row */
+.stats-overview {
+    margin-top: 32px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    padding: 22px;
+    border-radius: 10px;
+    background-image: linear-gradient(rgba(255, 233, 192, 0.55), rgba(255, 233, 192, 0.55)), url("../images/lined-paper.jpg");
+    background-size: cover;
+    border: 1px solid rgba(100, 15, 57, 0.2);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.stat-label {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #325543;
+}
+
+.stat-value {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 30px;
+    color: #640f39;
+}
+
+.stat-delta {
+    font-size: 13px;
+    color: #121214;
+}
+
+.stat-delta.positive {
+    color: #325543;
+    font-weight: 600;
+}
+
+/* Revenue & Rating Stats Row */
+.stats-overview {
+    margin-top: 32px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    padding: 22px;
+    border-radius: 10px;
+    background-image: linear-gradient(rgba(255, 233, 192, 0.65), rgba(255, 233, 192, 0.65)), url("../images/flower.jpg");
+    background-size: cover;
+    border: 1px solid rgba(100, 15, 57, 0.2);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.stat-label {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #325543;
+}
+
+.stat-value {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 30px;
+    color: #640f39;
+}
+
+.stat-delta {
+    font-size: 13px;
+    color: #121214;
+}
+
+.stat-delta.positive {
+    color: #325543;
+    font-weight: 600;
+}
+
+/* Main Portfolio & Ratings Layout */
+.dashboard-main-grid {
+    margin-top: 36px;
+    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.dashboard-panel {
+    padding: 26px;
+    border-radius: 12px;
+    background-image: linear-gradient(rgba(255, 251, 242, 0.88), rgba(255, 251, 242, 0.88)), url("../images/lined-paper.jpg");
+    background-size: cover;
+    border: 1px solid rgba(100, 15, 57, 0.22);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    min-width: 0;
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.panel-header h2 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 26px;
+    color: #640f39;
+    margin-bottom: 4px;
+}
+
+.panel-header p {
+    font-size: 14px;
+    color: #325543;
+}
+
+.panel-action-link {
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #640f39;
+    padding: 7px 12px;
+    border-radius: 6px;
+    border: 1.5px solid #640f39;
+    background-color: #fffbf2;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.panel-action-link:hover {
+    background-color: #640f39;
+    color: #F9FAFB;
+}
+
+/* Main Portfolio & Ratings Layout */
+.dashboard-main-grid {
+    margin-top: 36px;
+    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.dashboard-panel {
+    padding: 26px;
+    border-radius: 12px;
+    background-image: linear-gradient(rgba(255, 251, 242, 0.88), rgba(255, 251, 242, 0.88)), url("../images/lined-paper.jpg");
+    background-size: cover;
+    border: 1px solid rgba(100, 15, 57, 0.22);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    min-width: 0;
+}
+
+.portfolio-panel {
+    background-image: linear-gradient(rgba(255, 251, 242, 0.55), rgba(86, 118, 45, 0.569)), url("../images/swish.jpg");
+    color: #F9FAFB;
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.panel-header h2 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 26px;
+    color: #640f39;
+    margin-bottom: 4px;
+}
+
+.panel-header p {
+    font-size: 14px;
+    color: #325543;
+}
+
+.panel-action-link {
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #640f39;
+    padding: 7px 12px;
+    border-radius: 6px;
+    border: 1.5px solid #640f39;
+    background-color: #fffbf2;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.panel-action-link:hover {
+    background-color: #640f39;
+    color: #F9FAFB;
+}
+
+/* Portfolio Cards */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.portfolio-card {
+    background-color: #fffbf2;
+    border: 1px solid rgba(119, 173, 134, 0.65);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-4px);
+    border-color: #640f39;
+}
+
+.portfolio-card img {
+    display: block;
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+}
+
+.portfolio-card-body {
+    padding: 14px;
+}
+
+.mini-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #325543;
+    background-color: rgba(119, 173, 134, 0.25);
+    padding: 2px 9px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+}
+
+.portfolio-card-body h3 {
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 19px;
+    color: #640f39;
+    margin-bottom: 4px;
+}
+
+.piece-meta {
+    font-size: 13px;
+    color: #325543;
+}
+
+/* Student Ratings Breakdown & Reviews */
+.rating-summary-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    padding: 16px;
+    border-radius: 10px;
+    background-color: rgba(255, 251, 242, 0.9);
+    border: 1px solid rgba(119, 173, 134, 0.55);
+    margin-bottom: 20px;
+}
+
+.rating-score-big {
+    text-align: center;
+    min-width: 105px;
+}
+
+.rating-score-big strong {
+    display: block;
+    font-family: 'Redaction 35', sans-serif;
+    font-size: 36px;
+    line-height: 1;
+    color: #640f39;
+}
+
+.rating-score-big span {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #325543;
+}
+
+.rating-score-big small {
+    display: block;
+    font-size: 11.5px;
+    color: #121214;
+    margin-top: 4px;
+}
+
+.rating-bars {
+    flex: 1 1 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.rating-bar-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #325543;
+}
+
+.rating-bar-row > span:first-child {
+    width: 28px;
+}
+
+.rating-bar-row > span:last-child {
+    width: 34px;
+    text-align: right;
+}
+
+.bar-track {
+    flex: 1;
+    height: 8px;
+    background-color: rgba(119, 173, 134, 0.25);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background-color: #640f39;
+    border-radius: 999px;
+}
+
+.review-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.review-item {
+    padding: 14px 16px;
+    border-radius: 8px;
+    background-color: #fffbf2;
+    border: 1px solid rgba(100, 15, 57, 0.16);
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.review-top strong {
+    font-size: 14px;
+    color: #640f39;
+}
+
+.review-stars {
+    font-size: 13.5px;
+    color: #325543;
+    letter-spacing: 1px;
+}
+
+.review-item p {
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #121214;
+}
+
