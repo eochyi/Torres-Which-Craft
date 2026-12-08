@@ -327,6 +327,60 @@
     color: #121214;
 }
 
+
+.art-item {
+    position: relative;
+}
+
+.ask-commission-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(18, 18, 20, 0.85);
+    color: #F9FAFB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px;
+    text-align: center;
+    z-index: 5;
+}
+
+.ask-commission-overlay p {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fffbf2;
+}
+
+.ask-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.ask-yes-btn,
+.ask-no-btn {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ask-yes-btn {
+    background-color: #640f39;
+    color: #F9FAFB;
+}
+
+.ask-no-btn {
+    background-color: #fffbf2;
+    color: #121214;
+}
+
+
 /* Pinterest-Style Masonry Feed Below Featured */
 .masonry-feed {
     column-count: 4;
